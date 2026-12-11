@@ -35,9 +35,7 @@
 <li class="active nav-item dropdown">
   <button class="nav-link dropdown-toggle" type="button" id="dropdown-articles" data-bs-toggle="dropdown" aria-expanded="false" aria-haspopup="true">Articles</button>
   <ul class="dropdown-menu" aria-labelledby="dropdown-articles">
-<li><a class="dropdown-item" href="../articles/instructions.html">Instructions for BST260 projects, 2026</a></li>
-    <li><a class="dropdown-item" href="../articles/proposal.html">Project Proposal: Missing Data in NHANES and Waterborne Outbreak Size</a></li>
-    <li><a class="dropdown-item" href="../articles/stubs.html">Stubs for BST260 projects, 2026</a></li>
+<li><a class="dropdown-item" href="../articles/proposal.html">Project Proposal: Missing Data in NHANES and Waterborne Outbreak Size</a></li>
   </ul>
 </li>
       </ul>
@@ -58,7 +56,7 @@
       <h1>Project Proposal: Missing Data in NHANES and Waterborne Outbreak Size</h1>
 
       <p class="author">Yi Wang</p>
-      <p class="date">2026-11-18</p>
+      <p class="date">2026-12-11</p>
 
       <small class="dont-index">Source: <a href="https://github.com/ywang1504/finalproject/blob/HEAD/vignettes/proposal.qmd" class="external-link"><code>vignettes/proposal.qmd</code></a></small>
       <div class="d-none name"><code></code></div>
@@ -77,6 +75,7 @@
 <li>
 <p><strong>Research question</strong></p>
 <p>Among adults aged 20 years and older in the NHANES dataset provided in the NHANES R package, are age and recorded sex associated with a missing response to the depressed-mood item?</p>
+<p><strong>Motivation.</strong> Missing data are common in epidemiological research, and analyses restricted to complete records can be biased and lose precision when missingness is related to participant characteristics <span class="citation" data-cites="Sterne2009">(<a href="#ref-Sterne2009" role="doc-biblioref">Sterne et al. 2009</a>)</span>. Describing who is missing the depressed-mood item is therefore a necessary first step before deciding whether a complete-case analysis is adequate or whether methods such as multiple imputation should be considered.</p>
 </li>
 <li>
 <p><strong>Unit of analysis and population</strong></p>
@@ -100,6 +99,7 @@
 <li>
 <p><strong>Research question</strong></p>
 <p>Among reported US waterborne disease outbreaks, does the number of illnesses per outbreak differ between drinking water, treated recreational water, and untreated recreational water exposures?</p>
+<p><strong>Motivation.</strong> CDC surveillance shows that outbreaks linked to treated recreational water (pools, hot tubs, and water playgrounds) are reported every year through the National Outbreak Reporting System, and that the number of cases per outbreak varies widely by etiology; <em>Cryptosporidium</em> alone accounted for most of the reported cases <span class="citation" data-cites="Hlavsa2021">(<a href="#ref-Hlavsa2021" role="doc-biblioref">Hlavsa et al. 2021</a>)</span>. Comparing outbreak size across water exposure types can show which settings tend to produce the largest outbreaks and where prevention efforts may have the greatest effect.</p>
 </li>
 <li>
 <p><strong>Unit of analysis and population</strong></p>
@@ -117,7 +117,17 @@
 <p><strong>Prespecified confounders and adjustment variables</strong></p>
 <p>Before examining exposure–outcome associations, I will specify year, season, and US Census region as adjustment variables. Water use and environmental conditions can vary by season and region, while reporting practices can change over time; these factors may be associated with both exposure type and reported outbreak size. Year will be modeled numerically with allowance for a nonlinear trend, and season and region will be categorical. Season will be derived from the recorded month and region from the recorded state. Records missing these adjustment variables will be excluded from the adjusted model but retained in descriptive summaries when possible. The adjusted model will compare outbreak sizes across water exposure types while accounting for these temporal and geographic differences.</p>
 </li>
-</ol></section><script id="quarto-html-after-body" type="application/javascript">
+</ol></section><section class="level2"><h2 id="references">References<a class="anchor" aria-label="anchor" href="#references"></a>
+</h2>
+<div id="refs" class="references csl-bib-body hanging-indent" data-entry-spacing="0" role="list">
+<div id="ref-Hlavsa2021" class="csl-entry" role="listitem">
+Hlavsa, Michele C., Samaria K. Aluko, Allison D. Miller, John Person, Megan E. Gerdes, Sooji Lee, Joseph P. Laco, Elizabeth J. Hannapel, and Vincent R. Hill. 2021. <span>“Outbreaks Associated with Treated Recreational Water - United States, 2015-2019.”</span> <em>MMWR. Morbidity and Mortality Weekly Report</em> 70 (20): 733–38. <a href="https://doi.org/10.15585/mmwr.mm7020a1" class="external-link">https://doi.org/10.15585/mmwr.mm7020a1</a>.
+</div>
+<div id="ref-Sterne2009" class="csl-entry" role="listitem">
+Sterne, Jonathan A. C., Ian R. White, John B. Carlin, Michael Spratt, Patrick Royston, Michael G. Kenward, Angela M. Wood, and James R. Carpenter. 2009. <span>“Multiple Imputation for Missing Data in Epidemiological and Clinical Research: Potential and Pitfalls.”</span> <em>BMJ (Clinical Research Ed.)</em> 338 (June): b2393. <a href="https://doi.org/10.1136/bmj.b2393" class="external-link">https://doi.org/10.1136/bmj.b2393</a>.
+</div>
+</div>
+</section><script id="quarto-html-after-body" type="application/javascript">
 window.document.addEventListener("DOMContentLoaded", function (event) {
   const toggleBodyColorMode = (bsSheetEl) => {
     const mode = bsSheetEl.getAttribute("data-mode");

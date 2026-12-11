@@ -1,119 +1,161 @@
-PMID- 33350905
+PMID- 19564179
 OWN - NLM
 STAT- MEDLINE
-DCOM- 20210618
-LR  - 20210618
-IS  - 1080-6059 (Electronic)
-IS  - 1080-6040 (Print)
-IS  - 1080-6040 (Linking)
-VI  - 27
-IP  - 1
-DP  - 2021 Jan
-TI  - Estimate of Burden and Direct Healthcare Cost of Infectious Waterborne Disease in 
-      the United States.
-PG  - 140-149
-LID - 10.3201/eid2701.190676 [doi]
-AB  - Provision of safe drinking water in the United States is a great public health 
-      achievement. However, new waterborne disease challenges have emerged (e.g., aging 
-      infrastructure, chlorine-tolerant and biofilm-related pathogens, increased 
-      recreational water use). Comprehensive estimates of the health burden for all 
-      water exposure routes (ingestion, contact, inhalation) and sources (drinking, 
-      recreational, environmental) are needed. We estimated total illnesses, emergency 
-      department (ED) visits, hospitalizations, deaths, and direct healthcare costs for 
-      17 waterborne infectious diseases. About 7.15 million waterborne illnesses occur 
-      annually (95% credible interval [CrI] 3.88 million-12.0 million), results in 
-      601,000 ED visits (95% CrI 364,000-866,000), 118,000 hospitalizations (95% CrI 
-      86,800-150,000), and 6,630 deaths (95% CrI 4,520-8,870) and incurring US $3.33 
-      billion (95% CrI 1.37 billion-8.77 billion) in direct healthcare costs. Otitis 
-      externa and norovirus infection were the most common illnesses. Most 
-      hospitalizations and deaths were caused by biofilm-associated pathogens 
-      (nontuberculous mycobacteria, Pseudomonas, Legionella), costing US $2.39 billion 
-      annually.
-FAU - Collier, Sarah A
-AU  - Collier SA
-FAU - Deng, Li
-AU  - Deng L
-FAU - Adam, Elizabeth A
-AU  - Adam EA
-FAU - Benedict, Katharine M
-AU  - Benedict KM
-FAU - Beshearse, Elizabeth M
-AU  - Beshearse EM
-FAU - Blackstock, Anna J
-AU  - Blackstock AJ
-FAU - Bruce, Beau B
-AU  - Bruce BB
-FAU - Derado, Gordana
-AU  - Derado G
-FAU - Edens, Chris
-AU  - Edens C
-FAU - Fullerton, Kathleen E
-AU  - Fullerton KE
-FAU - Gargano, Julia W
-AU  - Gargano JW
-FAU - Geissler, Aimee L
-AU  - Geissler AL
-FAU - Hall, Aron J
-AU  - Hall AJ
-FAU - Havelaar, Arie H
-AU  - Havelaar AH
+DCOM- 20090720
+LR  - 20250529
+IS  - 1756-1833 (Electronic)
+IS  - 0959-8138 (Print)
+IS  - 0959-8138 (Linking)
+VI  - 338
+DP  - 2009 Jun 29
+TI  - Multiple imputation for missing data in epidemiological and clinical research: 
+      potential and pitfalls.
+PG  - b2393
+LID - bmj.b2393 [pii]
+LID - 10.1136/bmj.b2393 [doi]
+LID - b2393
+AB  - Most studies have some missing data. Jonathan Sterne and colleagues describe the 
+      appropriate use and reporting of the multiple imputation approach to dealing with 
+      them
+FAU - Sterne, Jonathan A C
+AU  - Sterne JA
+AD  - Department of Social Medicine, University of Bristol, Bristol BS8 2PR. 
+      jonathan.sterne@bristol.ac.uk
+FAU - White, Ian R
+AU  - White IR
+FAU - Carlin, John B
+AU  - Carlin JB
+FAU - Spratt, Michael
+AU  - Spratt M
+FAU - Royston, Patrick
+AU  - Royston P
+FAU - Kenward, Michael G
+AU  - Kenward MG
+FAU - Wood, Angela M
+AU  - Wood AM
+FAU - Carpenter, James R
+AU  - Carpenter JR
+LA  - eng
+GR  - RG/08/014/24067/BHF_/British Heart Foundation/United Kingdom
+GR  - G0600599/MRC_/Medical Research Council/United Kingdom
+GR  - U.1052.00.006/MRC_/Medical Research Council/United Kingdom
+GR  - G0701619/MRC_/Medical Research Council/United Kingdom
+GR  - MC_U105260558/MRC_/Medical Research Council/United Kingdom
+PT  - Journal Article
+PT  - Research Support, Non-U.S. Gov't
+DEP - 20090629
+PL  - England
+TA  - BMJ
+JT  - BMJ (Clinical research ed.)
+JID - 8900488
+SB  - IM
+MH  - Bias
+MH  - Biomedical Research/*standards/statistics & numerical data
+MH  - Data Collection/*standards/statistics & numerical data
+MH  - Random Allocation
+MH  - Research Design
+PMC - PMC2714692
+COIS- Competing interests: None declared.
+EDAT- 2009/07/01 09:00
+MHDA- 2009/07/21 09:00
+PMCR- 2009/06/29
+CRDT- 2009/07/01 09:00
+PHST- 2009/07/01 09:00 [entrez]
+PHST- 2009/07/01 09:00 [pubmed]
+PHST- 2009/07/21 09:00 [medline]
+PHST- 2009/06/29 00:00 [pmc-release]
+AID - bmj.b2393 [pii]
+AID - stej610915 [pii]
+AID - 10.1136/bmj.b2393 [doi]
+PST - epublish
+SO  - BMJ. 2009 Jun 29;338:b2393. doi: 10.1136/bmj.b2393.
+
+PMID- 34014907
+OWN - NLM
+STAT- MEDLINE
+DCOM- 20210521
+LR  - 20210528
+IS  - 1545-861X (Electronic)
+IS  - 0149-2195 (Print)
+IS  - 0149-2195 (Linking)
+VI  - 70
+IP  - 20
+DP  - 2021 May 21
+TI  - Outbreaks Associated with Treated Recreational Water - United States, 2015-2019.
+PG  - 733-738
+LID - 10.15585/mmwr.mm7020a1 [doi]
+AB  - Outbreaks associated with treated recreational water can be caused by pathogens 
+      or chemicals in aquatic venues such as pools, hot tubs, water playgrounds, or 
+      other artificially constructed structures that are intended for recreational or 
+      therapeutic purposes. For the pseriod 2015-2019, public health officials from 36 
+      states and the District of Columbia (DC) voluntarily reported 208 outbreaks 
+      associated with treated recreational water. Almost all (199; 96%) of the 
+      outbreaks were associated with public (nonbackyard) pools, hot tubs, or water 
+      playgrounds. These outbreaks resulted in at least 3,646 cases of illness, 286 
+      hospitalizations, and 13 deaths. Among the 155 (75%) outbreaks with a confirmed 
+      infectious etiology, 76 (49%) were caused by Cryptosporidium (which causes 
+      cryptosporidiosis, a gastrointestinal illness) and 65 (42%) by Legionella (which 
+      causes Legionnaires' disease, a severe pneumonia, and Pontiac fever, a milder 
+      illness with flu-like symptoms). Cryptosporidium accounted for 2,492 (84%) of 
+      2,953 cases resulting from the 155 outbreaks with a confirmed etiology. All 13 
+      deaths occurred in persons affected by a Legionnaires' disease outbreak. Among 
+      the 208 outbreaks, 71 (34%) were associated with a hotel (i.e., hotel, motel, 
+      lodge, or inn) or a resort, and 107 (51%) started during June-August. 
+      Implementing recommendations in CDC's Model Aquatic Health Code (MAHC) (1) can 
+      help prevent outbreaks associated with treated recreational water in public 
+      aquatic venues.
+FAU - Hlavsa, Michele C
+AU  - Hlavsa MC
+FAU - Aluko, Samaria K
+AU  - Aluko SK
+FAU - Miller, Allison D
+AU  - Miller AD
+FAU - Person, John
+AU  - Person J
+FAU - Gerdes, Megan E
+AU  - Gerdes ME
+FAU - Lee, Sooji
+AU  - Lee S
+FAU - Laco, Joseph P
+AU  - Laco JP
+FAU - Hannapel, Elizabeth J
+AU  - Hannapel EJ
 FAU - Hill, Vincent R
 AU  - Hill VR
-FAU - Hoekstra, Robert M
-AU  - Hoekstra RM
-FAU - Reddy, Sujan C
-AU  - Reddy SC
-FAU - Scallan, Elaine
-AU  - Scallan E
-FAU - Stokes, Erin K
-AU  - Stokes EK
-FAU - Yoder, Jonathan S
-AU  - Yoder JS
-FAU - Beach, Michael J
-AU  - Beach MJ
 LA  - eng
 PT  - Journal Article
+DEP - 20210521
 PL  - United States
-TA  - Emerg Infect Dis
-JT  - Emerging infectious diseases
-JID - 9508155
+TA  - MMWR Morb Mortal Wkly Rep
+JT  - MMWR. Morbidity and mortality weekly report
+JID - 7802429
 SB  - IM
-MH  - *Communicable Diseases/epidemiology
-MH  - Health Care Costs
-MH  - Hospitalization
+MH  - Baths/adverse effects
+MH  - Communicable Diseases/*epidemiology/etiology
+MH  - Cryptosporidium/isolation & purification
+MH  - Disease Outbreaks/*statistics & numerical data
+MH  - Health Resorts/statistics & numerical data
 MH  - Humans
+MH  - Legionella/isolation & purification
+MH  - *Recreation
+MH  - Swimming Pools/statistics & numerical data
 MH  - United States/epidemiology
 MH  - Water Microbiology
-MH  - *Waterborne Diseases/epidemiology
-PMC - PMC7774540
-OTO - NOTNLM
-OT  - Campylobacter
-OT  - Cryptosporidium
-OT  - Giardia
-OT  - Legionella
-OT  - Pseudomonas
-OT  - Salmonella
-OT  - Shiga toxin-producing Escherichia coli
-OT  - Shigella
-OT  - United States
-OT  - Vibrio
-OT  - bacteria
-OT  - burden of disease
-OT  - cost of illness
-OT  - nontuberculous mycobacteria
-OT  - norovirus
-OT  - otitis externa
-OT  - viruses
-OT  - waterborne
-EDAT- 2020/12/23 06:00
-MHDA- 2021/06/22 06:00
-PMCR- 2021/01/01
-CRDT- 2020/12/22 12:17
-PHST- 2020/12/22 12:17 [entrez]
-PHST- 2020/12/23 06:00 [pubmed]
-PHST- 2021/06/22 06:00 [medline]
-PHST- 2021/01/01 00:00 [pmc-release]
-AID - 19-0676 [pii]
-AID - 10.3201/eid2701.190676 [doi]
-PST - ppublish
-SO  - Emerg Infect Dis. 2021 Jan;27(1):140-149. doi: 10.3201/eid2701.190676.
+MH  - Water Purification/*statistics & numerical data
+PMC - PMC8136425
+COIS- All authors have completed and submitted the International Committee of Medical 
+      Journal Editors form for disclosure of potential conflicts of interest. No 
+      potential conflicts of interest were disclosed.
+EDAT- 2021/05/21 06:00
+MHDA- 2021/05/22 06:00
+PMCR- 2021/05/21
+CRDT- 2021/05/20 18:08
+PHST- 2021/05/20 18:08 [entrez]
+PHST- 2021/05/21 06:00 [pubmed]
+PHST- 2021/05/22 06:00 [medline]
+PHST- 2021/05/21 00:00 [pmc-release]
+AID - mm7020a1 [pii]
+AID - 10.15585/mmwr.mm7020a1 [doi]
+PST - epublish
+SO  - MMWR Morb Mortal Wkly Rep. 2021 May 21;70(20):733-738. doi: 
+      10.15585/mmwr.mm7020a1.

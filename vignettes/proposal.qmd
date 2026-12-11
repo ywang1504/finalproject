@@ -3,7 +3,8 @@ title: "Project Proposal: Missing Data in NHANES and Waterborne Outbreak Size"
 format: html
 editor: visual
 author: "Yi Wang"
-date: 2026-11-18
+date: 2026-12-11
+bibliography: refs.bib
 ---
 
 ### To: BST260 Teaching Team, Fall 2026
@@ -13,6 +14,8 @@ date: 2026-11-18
 1.  **Research question**
 
     Among adults aged 20 years and older in the NHANES dataset provided in the NHANES R package, are age and recorded sex associated with a missing response to the depressed-mood item?
+
+    **Motivation.** Missing data are common in epidemiological research, and analyses restricted to complete records can be biased and lose precision when missingness is related to participant characteristics [@Sterne2009]. Describing who is missing the depressed-mood item is therefore a necessary first step before deciding whether a complete-case analysis is adequate or whether methods such as multiple imputation should be considered.
 
 2.  **Unit of analysis and population**
 
@@ -36,6 +39,8 @@ date: 2026-11-18
 
     Among reported US waterborne disease outbreaks, does the number of illnesses per outbreak differ between drinking water, treated recreational water, and untreated recreational water exposures?
 
+    **Motivation.** CDC surveillance shows that outbreaks linked to treated recreational water (pools, hot tubs, and water playgrounds) are reported every year through the National Outbreak Reporting System, and that the number of cases per outbreak varies widely by etiology; *Cryptosporidium* alone accounted for most of the reported cases [@Hlavsa2021]. Comparing outbreak size across water exposure types can show which settings tend to produce the largest outbreaks and where prevention efforts may have the greatest effect.
+
 2.  **Unit of analysis and population**
 
     The unit of analysis will be one reported outbreak. I will use the CDC outbreak records distributed as waterborne in the finalproject R package and restrict the dataset to records whose primary transmission mode is Water. The study population will consist of reported outbreaks in the included US jurisdictions and years. I will document the dataset's source, coverage, and exclusions to make the selection of outbreaks reproducible.
@@ -51,3 +56,8 @@ date: 2026-11-18
 5.  **Prespecified confounders and adjustment variables**
 
     Before examining exposure–outcome associations, I will specify year, season, and US Census region as adjustment variables. Water use and environmental conditions can vary by season and region, while reporting practices can change over time; these factors may be associated with both exposure type and reported outbreak size. Year will be modeled numerically with allowance for a nonlinear trend, and season and region will be categorical. Season will be derived from the recorded month and region from the recorded state. Records missing these adjustment variables will be excluded from the adjusted model but retained in descriptive summaries when possible. The adjusted model will compare outbreak sizes across water exposure types while accounting for these temporal and geographic differences.
+
+## References
+
+::: {#refs}
+:::

@@ -10,6 +10,14 @@
     in the NHANES R package, are age and recorded sex associated with a
     missing response to the depressed-mood item?
 
+    **Motivation.** Missing data are common in epidemiological research,
+    and analyses restricted to complete records can be biased and lose
+    precision when missingness is related to participant characteristics
+    ([Sterne et al. 2009](#ref-Sterne2009)). Describing who is missing
+    the depressed-mood item is therefore a necessary first step before
+    deciding whether a complete-case analysis is adequate or whether
+    methods such as multiple imputation should be considered.
+
 2.  **Unit of analysis and population**
 
     The unit of analysis will be an individual participant, and the
@@ -68,6 +76,16 @@
     illnesses per outbreak differ between drinking water, treated
     recreational water, and untreated recreational water exposures?
 
+    **Motivation.** CDC surveillance shows that outbreaks linked to
+    treated recreational water (pools, hot tubs, and water playgrounds)
+    are reported every year through the National Outbreak Reporting
+    System, and that the number of cases per outbreak varies widely by
+    etiology; *Cryptosporidium* alone accounted for most of the reported
+    cases ([Hlavsa et al. 2021](#ref-Hlavsa2021)). Comparing outbreak
+    size across water exposure types can show which settings tend to
+    produce the largest outbreaks and where prevention efforts may have
+    the greatest effect.
+
 2.  **Unit of analysis and population**
 
     The unit of analysis will be one reported outbreak. I will use the
@@ -117,3 +135,18 @@
     The adjusted model will compare outbreak sizes across water exposure
     types while accounting for these temporal and geographic
     differences.
+
+## References
+
+Hlavsa, Michele C., Samaria K. Aluko, Allison D. Miller, John Person,
+Megan E. Gerdes, Sooji Lee, Joseph P. Laco, Elizabeth J. Hannapel, and
+Vincent R. Hill. 2021. “Outbreaks Associated with Treated Recreational
+Water - United States, 2015-2019.” *MMWR. Morbidity and Mortality Weekly
+Report* 70 (20): 733–38. <https://doi.org/10.15585/mmwr.mm7020a1>.
+
+Sterne, Jonathan A. C., Ian R. White, John B. Carlin, Michael Spratt,
+Patrick Royston, Michael G. Kenward, Angela M. Wood, and James R.
+Carpenter. 2009. “Multiple Imputation for Missing Data in
+Epidemiological and Clinical Research: Potential and Pitfalls.” *BMJ
+(Clinical Research Ed.)* 338 (June): b2393.
+<https://doi.org/10.1136/bmj.b2393>.

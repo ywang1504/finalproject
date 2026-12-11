@@ -2,10 +2,8 @@ pandoc: '3.2'
 pkgdown: 2.2.1
 pkgdown_sha: ~
 articles:
-  instructions: instructions.html
   proposal: proposal.html
-  stubs: stubs.html
-last_built: 2026-11-19T04:33Z
+last_built: 2026-12-11T07:05Z
 urls:
-  reference: https://github.com.io/ywang1504/finalproject/reference
-  article: https://github.com.io/ywang1504/finalproject/articles
+  reference: https://ywang1504.github.io/finalproject/reference
+  article: https://ywang1504.github.io/finalproject/articles

@@ -35,9 +35,7 @@
 <li class="nav-item dropdown">
   <button class="nav-link dropdown-toggle" type="button" id="dropdown-articles" data-bs-toggle="dropdown" aria-expanded="false" aria-haspopup="true">Articles</button>
   <ul class="dropdown-menu" aria-labelledby="dropdown-articles">
-<li><a class="dropdown-item" href="articles/instructions.html">Instructions for BST260 projects, 2026</a></li>
-    <li><a class="dropdown-item" href="articles/proposal.html">Project Proposal: Missing Data in NHANES and Waterborne Outbreak Size</a></li>
-    <li><a class="dropdown-item" href="articles/stubs.html">Stubs for BST260 projects, 2026</a></li>
+<li><a class="dropdown-item" href="articles/proposal.html">Project Proposal: Missing Data in NHANES and Waterborne Outbreak Size</a></li>
   </ul>
 </li>
       </ul>
@@ -56,10 +54,130 @@
   <main id="main" class="col-md-9"><div class="section level1">
 <div class="page-header"><h1 id="finalproject">finalproject<a class="anchor" aria-label="anchor" href="#finalproject"></a>
 </h1></div>
-<p>Instructions and template for projects for 2026 HSPH BST260</p>
-<p>Your project will be a working GitHub pages site that presents your interpretation of features of public health datasets.</p>
-<p>Please see <a href="https://vjcitn.github.io/bst260project-template/articles/instructions.html" class="external-link">instructions</a> to set up the infrastructure for your project and to learn about available datasets</p>
-<p>Please see <a href="https://vjcitn.github.io/bst260project-template/articles/stubs.html" class="external-link">project suggestion text</a> for some suggestions of how you might proceed with project work on selected datasets. More content will be added to this page in the near future.</p>
+<p><strong>BST260 Final Project, Fall 2026 · Yi Wang</strong></p>
+<p>This project investigates two questions using public health datasets encountered in BST260. The planned analyses are described below and will be presented as vignettes in this R package and on its <a href="https://ywang1504.github.io/finalproject/">pkgdown website</a>. Each vignette will document data sources, summarize the variables of interest, state the investigative objective, and report findings and limitations.</p>
+<div class="section level2">
+<h2 id="project-objectives">Project objectives<a class="anchor" aria-label="anchor" href="#project-objectives"></a>
+</h2>
+<div class="section level3">
+<h3 id="id_1-missing-data-in-nhanes">1. Missing data in NHANES<a class="anchor" aria-label="anchor" href="#id_1-missing-data-in-nhanes"></a>
+</h3>
+<p><strong>Question:</strong> Among adults aged 20 years and older, are age and recorded sex associated with a missing response to the depressed-mood item?</p>
+<p>Missing survey responses can bias results when the people who skip a question differ from those who answer it. This analysis will describe who is missing the depressed-mood item and examine how the composition of the sample changes when incomplete records are dropped.</p>
+</div>
+<div class="section level3">
+<h3 id="id_2-water-exposure-type-and-waterborne-outbreak-size">2. Water exposure type and waterborne outbreak size<a class="anchor" aria-label="anchor" href="#id_2-water-exposure-type-and-waterborne-outbreak-size"></a>
+</h3>
+<p><strong>Question:</strong> Among reported US waterborne disease outbreaks, does the number of illnesses per outbreak differ between drinking water, treated recreational water, and untreated recreational water?</p>
+<p>Outbreak size is a key measure of public health impact. This analysis will compare how large outbreaks tend to be across the three types of water exposure.</p>
+</div>
+</div>
+<div class="section level2">
+<h2 id="data">Data<a class="anchor" aria-label="anchor" href="#data"></a>
+</h2>
+<table class="table">
+<colgroup>
+<col width="33%">
+<col width="33%">
+<col width="33%">
+</colgroup>
+<thead><tr class="header">
+<th>Dataset</th>
+<th>Source</th>
+<th>Access in R</th>
+</tr></thead>
+<tbody>
+<tr class="odd">
+<td>NHANES</td>
+<td>CDC National Health and Nutrition Examination Survey, 2009–2010 and 2011–2012 cycles, distributed in the NHANES R package.</td>
+<td><code>data("NHANES", package = "NHANES")</code></td>
+</tr>
+<tr class="even">
+<td>waterborne</td>
+<td>CDC outbreak records obtained through the CDC data API discussed in class and distributed in the finalproject R package.</td>
+<td><code>data("waterborne", package = "finalproject")</code></td>
+</tr>
+</tbody>
+</table>
+<p>The NHANES dataset was resampled from the original survey records, so some participant IDs repeat. The waterborne dataset contains multiple transmission modes; this analysis will select records whose primary transmission mode is Water.</p>
+<p>Each vignette will give full provenance details, including inclusion criteria, variable coding, and the number of records excluded at each step.</p>
+</div>
+<div class="section level2">
+<h2 id="planned-methods">Planned methods<a class="anchor" aria-label="anchor" href="#planned-methods"></a>
+</h2>
+<ul>
+<li>
+<strong>NHANES:</strong> descriptive summaries of missingness by age group and sex; logistic regression for the probability of a missing response, adjusted for race/ethnicity and survey cycle; and a comparison of demographic distributions before and after excluding incomplete records.</li>
+<li>
+<strong>waterborne:</strong> descriptive comparison of outbreak sizes (means, medians, interquartile ranges, distributions) across exposure types; negative binomial regression adjusted for year, season, and US Census region; and a sensitivity analysis that excludes the largest outbreak.</li>
+</ul>
+</div>
+<div class="section level2">
+<h2 id="outcomes">Outcomes<a class="anchor" aria-label="anchor" href="#outcomes"></a>
+</h2>
+<blockquote>
+<p>Analyses are in progress. This section will be updated with the main findings and limitations of each vignette.</p>
+</blockquote>
+<table class="table">
+<thead><tr class="header">
+<th>Analysis</th>
+<th>Main finding</th>
+<th>Key limitation</th>
+</tr></thead>
+<tbody>
+<tr class="odd">
+<td>NHANES missing data</td>
+<td><em>to be added</em></td>
+<td><em>to be added</em></td>
+</tr>
+<tr class="even">
+<td>Waterborne outbreak size</td>
+<td><em>to be added</em></td>
+<td><em>to be added</em></td>
+</tr>
+</tbody>
+</table>
+</div>
+<div class="section level2">
+<h2 id="vignettes">Vignettes<a class="anchor" aria-label="anchor" href="#vignettes"></a>
+</h2>
+<ul>
+<li>
+<strong><a href="https://ywang1504.github.io/finalproject/articles/proposal.html">Proposal</a>:</strong> the project plan submitted to the BST260 Teaching Team</li>
+<li>
+<strong>NHANES missing data analysis:</strong> <em>coming soon</em>
+</li>
+<li>
+<strong>Waterborne outbreak size analysis:</strong> <em>coming soon</em>
+</li>
+</ul>
+<p>The proposal is available under <strong>Articles</strong> on the <a href="https://ywang1504.github.io/finalproject/">project website</a>. The two analysis vignettes will be added there when completed.</p>
+</div>
+<div class="section level2">
+<h2 id="installation">Installation<a class="anchor" aria-label="anchor" href="#installation"></a>
+</h2>
+<div class="sourceCode" id="cb1"><pre class="downlit sourceCode r">
+<code class="sourceCode R"><span><span class="co"># install.packages("devtools")</span></span>
+<span><span class="fu">devtools</span><span class="fu">::</span><span class="fu"><a href="https://devtools.r-lib.org/reference/install-deprecated.html" class="external-link">install_github</a></span><span class="op">(</span><span class="st">"ywang1504/finalproject"</span><span class="op">)</span></span>
+<span><span class="fu"><a href="https://rdrr.io/r/utils/install.packages.html" class="external-link">install.packages</a></span><span class="op">(</span><span class="st">"NHANES"</span><span class="op">)</span></span>
+<span></span>
+<span><span class="kw"><a href="https://rdrr.io/r/base/library.html" class="external-link">library</a></span><span class="op">(</span><span class="va"><a href="https://github.com/ywang1504/finalproject" class="external-link">finalproject</a></span><span class="op">)</span></span>
+<span><span class="fu"><a href="https://rdrr.io/r/utils/data.html" class="external-link">data</a></span><span class="op">(</span><span class="st">"waterborne"</span>, package <span class="op">=</span> <span class="st">"finalproject"</span><span class="op">)</span></span></code></pre></div>
+</div>
+<div class="section level2">
+<h2 id="reproducing-the-website">Reproducing the website<a class="anchor" aria-label="anchor" href="#reproducing-the-website"></a>
+</h2>
+<p>From the root of the repository:</p>
+<div class="sourceCode" id="cb2"><pre class="downlit sourceCode r">
+<code class="sourceCode R"><span><span class="fu">pkgdown</span><span class="fu">::</span><span class="fu"><a href="https://pkgdown.r-lib.org/reference/build_site.html" class="external-link">build_site</a></span><span class="op">(</span><span class="op">)</span></span></code></pre></div>
+<p>The site is built into the <code>docs/</code> folder and served by GitHub Pages from the <code>main</code> branch.</p>
+</div>
+<div class="section level2">
+<h2 id="author">Author<a class="anchor" aria-label="anchor" href="#author"></a>
+</h2>
+<p>Yi Wang, BST260, Harvard T.H. Chan School of Public Health, Fall 2026</p>
+<p>This project was built from the <a href="https://github.com/vjcitn/bst260project-template" class="external-link">bst260project-template</a> by Vincent Carey.</p>
+</div>
 </div>
   </main><aside class="col-md-3"><div class="links">
 <h2 data-toc-skip>Links</h2>
