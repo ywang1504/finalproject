@@ -14,7 +14,17 @@ Description: Examines demographic patterns in missing mental health responses
     Provides reproducible analyses, descriptive summaries, and visualizations
     through R package vignettes and a pkgdown website.
 Depends: R (>= 4.5.0)
-Suggests: knitr, testthat, rmarkdown, pkgdown
+Suggests:
+    knitr,
+    testthat,
+    rmarkdown,
+    pkgdown,
+    quarto,
+    NHANES,
+    ggplot2,
+    sandwich,
+    mgcv,
+    splines
 License: Artistic-2.0
 VignetteBuilder: quarto
 Encoding: UTF-8
