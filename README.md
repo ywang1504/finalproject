@@ -1,56 +1,31 @@
----
-editor_options:
-  markdown:
-    wrap: 72
----
-
 # finalproject
 
 **BST260 Final Project, Fall 2026 · Yi Wang**
 
-Welcome to my BST260 final project! I used two datasets from the Centers
-for Disease Control and Prevention (CDC) to explore how missing
-responses and unusually large outbreaks shape the conclusions I can draw
-from public health data.
+Welcome to my BST260 final project! I used two datasets from the Centers for Disease Control and Prevention (CDC) to explore how missing responses and unusually large outbreaks shape the conclusions I can draw from public health data.
 
 ## Explore the project
 
-Choose a question that interests you, or start with the [project
-proposal](https://ywang1504.github.io/finalproject/articles/proposal.html)
-to see how I planned both studies.
+Choose a question that interests you, or start with the [project proposal](https://ywang1504.github.io/finalproject/articles/proposal.html) to see how I planned both studies.
 
--   [Missing mental health responses in
-    NHANES](https://ywang1504.github.io/finalproject/articles/nhanes-missing-data.html)
-    — See which groups were less represented after I excluded records
-    with a missing response to a question about depressed mood.
--   [Water exposure type and reported outbreak
-    size](https://ywang1504.github.io/finalproject/articles/waterborne-outbreak-size.html)
-    — See how one outbreak in Wisconsin changed the comparison between
-    drinking water and recreational water.
+-   [Missing mental health responses in NHANES](https://ywang1504.github.io/finalproject/articles/nhanes-missing-data.html) — See which groups were less represented after I excluded records with a missing response to a question about depressed mood.
+-   [Water exposure type and reported outbreak size](https://ywang1504.github.io/finalproject/articles/waterborne-outbreak-size.html) — See how one outbreak in Wisconsin changed the comparison between drinking water and recreational water.
 
-Both analyses on the [project
-website](https://ywang1504.github.io/finalproject/) include R code,
-tables, figures, findings, and limitations.
+Both analyses on the [project website](https://ywang1504.github.io/finalproject/) include R code, tables, figures, findings, and limitations.
 
 ## Project objectives
 
 ### 1. Missing data in NHANES
 
-Among adults aged 20 years and older in the NHANES dataset provided in
-the NHANES R package, are age and recorded sex associated with a missing
-response to the depressed-mood item?
+Among adults aged 20 years and older in the NHANES dataset provided in the NHANES R package, are age and recorded sex associated with a missing response to the depressed-mood item?
 
-I also examined how excluding records with missing responses changed the
-sample's demographic composition.
+I also examined how excluding records with missing responses changed the sample's demographic composition.
 
 ### 2. Water exposure type and waterborne outbreak size
 
-Among reported US waterborne disease outbreaks, does the number of
-illnesses per outbreak differ between drinking water, treated
-recreational water, and untreated recreational water exposures?
+Among reported US waterborne disease outbreaks, does the number of illnesses per outbreak differ between drinking water, treated recreational water, and untreated recreational water exposures?
 
-I repeated the comparison without the largest outbreak to measure its
-influence on the results.
+I repeated the comparison without the largest outbreak to measure its influence on the results.
 
 ## Outcomes
 
@@ -68,18 +43,9 @@ influence on the results.
 
 ## Methods
 
-**NHANES.** I compared response availability by age and recorded sex,
-then fitted a logistic regression adjusting for race/ethnicity and
-survey cycle. I clustered standard errors by participant ID because the
-NHANES package resampled records. I compared age, sex, race/ethnicity,
-education and income relative to the poverty threshold before and after
-deletion.
+**NHANES.** I compared response availability by age and recorded sex, then fitted a logistic regression adjusting for race/ethnicity and survey cycle. I clustered standard errors by participant ID because the NHANES package resampled records. I compared age, sex, race/ethnicity, education and income relative to the poverty threshold before and after deletion.
 
-**Waterborne outbreaks.** I selected US reports with water as the
-primary transmission mode and one of the three exposure types. I
-compared means, medians and interquartile ranges, then fitted negative
-binomial models adjusting for year, season and US Census region. The
-models included 2,679 outbreaks with a region assignment.
+**Waterborne outbreaks.** I selected US reports with water as the primary transmission mode and one of the three exposure types. I compared means, medians and interquartile ranges, then fitted negative binomial models adjusting for year, season and US Census region. The models included 2,679 outbreaks with a region assignment.
 
 ## Installation
 
@@ -96,13 +62,10 @@ With Quarto installed, run the following in R from the repository root.
 pkgdown::build_site()
 ```
 
-GitHub Pages serves the site from the `docs/` folder on the `main`
-branch.
+GitHub Pages serves the site from the `docs/` folder on the `main` branch.
 
 ## Author
 
 Yi Wang, BST260, Harvard T.H. Chan School of Public Health, Fall 2026
 
-This project was built from the
-[bst260project-template](https://github.com/vjcitn/bst260project-template)
-by Vincent Carey.
+This project was built from the [bst260project-template](https://github.com/vjcitn/bst260project-template) by Vincent Carey.
